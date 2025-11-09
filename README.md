@@ -1,4 +1,4 @@
-# Mutual Exlusive Traffic Simulation
+# Mutual Exclusive Traffic Simulation
 
 This project simulates a street cross (server) in which cars (clients) can request resources (the path inside the cross) in a mutual exclusive way.
 
